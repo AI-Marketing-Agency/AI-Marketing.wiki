@@ -1,4 +1,4 @@
-# Artificial intelligence marketing (AIM) Marketing Wiki
+# Brought to you by Web0X AI marketing Agency
 
 Welcome to the **Web0x AI Agency Wiki**! This guide is designed to help businesses and individuals understand how **AI-driven marketing, SEO, public relations, communication, and advertising** are transforming the digital landscape. This wiki serves as a **DIY resource** for leveraging AI in marketing strategies. For in-depth solutions, visit [web0x.ai](https://web0x.ai).
 
