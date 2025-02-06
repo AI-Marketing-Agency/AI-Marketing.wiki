@@ -1,21 +1,6 @@
 # Brought to you by Web0X AI marketing Agency
 
 Welcome to the **Web0x AI Agency Wiki**! This guide is designed to help businesses and individuals understand how **AI-driven marketing, SEO, public relations, communication, and advertising** are transforming the digital landscape. This wiki serves as a **DIY resource** for leveraging AI in marketing strategies. For in-depth solutions, visit [web0x.ai](https://web0x.ai).
-
----
-
-## 📖 **Table of Contents**
-
-1. [Introduction to AI in Marketing](#introduction-to-ai-in-marketing)
-2. [Why AI is Essential for Marketing](#why-ai-is-essential-for-marketing)
-3. [AI-Powered SEO Strategies](#ai-powered-seo-strategies)
-4. [AI in Public Relations & Communication](#ai-in-public-relations--communication)
-5. [AI-Driven Advertising & Media Buying](#ai-driven-advertising--media-buying)
-6. [AI Tools for Marketing Automation](#ai-tools-for-marketing-automation)
-7. [Measuring AI Marketing Success](#measuring-ai-marketing-success)
-8. [Future of AI in Marketing](#future-of-ai-in-marketing)
-9. [Resources & Further Reading](#resources--further-reading)
-
 ---
 
 ## 🚀 **Introduction to AI in Marketing**
